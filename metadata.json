@@ -1,0 +1,6 @@
+{
+  "name": "Cadence — Music & Video Studio",
+  "description": "An ad-free, local-first, modular music and video streaming experience with synchronized word-level lyrics, 10-band EQ, smart offline caching, local file playback, and interactive system architecture blueprint.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
